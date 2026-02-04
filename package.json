@@ -1,0 +1,23 @@
+{
+  "name": "bun-serialization-benchmark",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "avsc": "^5.7.9",
+    "bson": "^7.2.0",
+    "cbor-x": "^1.6.0",
+    "mitata": "^1.0.34",
+    "msgpackr": "^1.11.8",
+    "protobufjs": "^8.0.0"
+  },
+  "trustedDependencies": [
+    "protobufjs"
+  ]
+}
